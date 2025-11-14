@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head><title>Django To-Do App</title></head>
+<body style="font-family: Arial; margin: 40px;">
+<h1>Django To-Do App</h1>
+<form method="POST">{% csrf_token %}
+<input type="text" name="task" required>
+<button type="submit">Add</button>
+</form>
+<ul>{% for t in tasks %}<li>{{t}}</li>{% endfor %}</ul>
+</body>
+</html>
